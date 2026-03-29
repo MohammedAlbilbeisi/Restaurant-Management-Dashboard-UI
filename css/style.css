@@ -1,0 +1,750 @@
+
+
+.Branches-Statistics h1 {
+color: #0D4D9A;
+font-size: 24px;
+
+
+}
+
+.linksss {
+
+color: #FB8500;
+margin-top: 70px;
+
+
+}
+.linksss  label{
+
+font-size: 14px !important;
+width: 100px; 
+height: 39px;
+font-weight: 400;
+
+
+}
+
+
+.btn-check:active+.btn-outline-primary,
+.btn-check:checked+.btn-outline-primary,
+.btn-outline-primary.active,
+.btn-outline-primary.dropdown-toggle.show,
+.btn-outline-primary:active {
+color: #FFFF;
+border: 0.5px solid #DFDFDF;
+border-radius: 6px;
+background: #FB8500 !important;
+box-shadow: none !important;
+}
+
+.btn:hover {
+background: #FB8500;
+border: none !important;
+box-shadow: none !important;
+
+
+}
+
+.linksss i {
+
+color: #FB8500 !important;
+
+cursor: pointer;
+
+}
+
+.btn-outline-primary {
+color: #0D4E9A;
+border-color: #DFDFDF;
+}
+
+.Actions {
+margin-top: 20px;
+}
+
+.Actions option,
+.Actions label {
+color: #0D4E9A !important;
+font-size: 14px;
+}
+
+.page-wrapper {
+background: #FFFFFF;
+height: unset !important;
+min-height: none
+}
+
+body {
+background: #FFFFFF;
+
+}
+
+thead {
+
+background-color: #F3F6F9 !important;
+
+}
+
+thead tr th {
+font-size: 14px;
+color: #B5B5C3 !important;
+}
+
+tbody tr th,
+tbody tr td {
+color: #464E5F !important;
+font-size: 14px;
+}
+
+td a {
+color: #0D4D9A !important;
+font-size: 14px;
+}
+
+th .form-check {
+display: inline !important;
+}
+
+/*add full-width input fields*/
+.modal0  input[type=text],.modal0 select {
+/* width: 311px;*/
+padding: 12px 20px;
+/*   margin: 8px 0;*/
+display: block;
+box-sizing: border-box;
+height:37px    ;
+width:367px    ;
+text-align: center;
+margin: auto;
+
+
+}
+.modal0   input[type=text] {
+margin-top: 5px;
+height:37px !important ;
+width:367px  !important ;
+border-radius: 8px;
+border: 1px solid #464E5F;
+
+}
+.modal0    select {
+width:367px !important ;
+height:37px !important ;
+width:367px  !important ;
+border-radius: 8px;
+border: 1px solid #464E5F;
+
+
+
+}
+
+
+
+.modal0   h4{
+border: none !important;
+padding: 0;
+margin: 0;
+margin-top: 5px;
+margin-bottom: 2px;
+color: #000 !important;
+}
+
+.modal0   select{
+border: 1px solid #000  ;
+border-radius: 8px;
+height:38px;
+
+}
+/* set a style for all buttons*/
+.ifilter  button {
+color: white;
+margin: 0px;
+cursor: pointer;
+
+
+
+background: #FFFFFF;
+border: 0.5px solid #D9DAE6;
+border-radius: 6px;
+}
+.ifilter  button:hover{
+background-color: #ffff;
+
+}
+/*set styles for the cancel button*/
+.cancelbtn {
+padding: 14px 20px;
+background-color: #FF2E00;
+}
+
+/*float cancel and signup buttons and add an equal width*/
+.modal0 .cancelbtn,
+.modal0 .savebtn {
+float: right;
+width: 116px;
+height: 39px;
+background-color: #0D4D9A;
+border-radius: 50px;
+font-size: 12px;
+line-height: .8;
+margin-top: 10px;
+color: #ffff;
+border: none;
+margin-right: 71px;
+margin-top: 27px;
+
+}
+
+.cancelbtn {
+
+background-color: #E74C3C;
+
+
+}
+
+/*add padding to container elements*/
+.container {
+padding: 16px;
+}
+
+/*define the modal’s background*/
+#id013 label {
+width: 80%;
+display: block;
+font-size: 14px;
+margin: 0;
+padding-top: 5px;
+text-align: left;
+margin-left: 16px;
+color: #0D4E9A !important;
+
+
+}
+
+#id013 h4 {
+color: #0D4E9A !important;
+font-size: 14px !important;
+border-bottom: 1px solid #D9DAE6;
+padding-left: 15px;
+padding-top: 0px;
+font-weight: bold;
+
+padding-left: 40px;
+padding-top: 0px;
+font-weight: bold;
+margin-bottom: 14px;
+
+}
+
+#id013 h5 {
+color: #0D4E9A !important;
+font-size: 14px !important;
+
+font-weight: bold;
+
+}
+
+
+
+.modal0  {
+display: none;
+position:fixed;
+z-index: 1;
+
+height: 264px !important;
+
+overflow: auto;
+background-color: rgb(0, 0, 0);
+background-color: rgba(0, 0, 0, 0.4);
+/*  padding-top: 60px;*/
+width: 483px !important;
+left: 29%;
+top:  0px;
+border-radius: 12px;
+
+
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1);
+
+}
+
+/*define the modal-content background*/
+
+.modal0 .modal-content {
+background-color: #fefefe;
+border: 1px solid #888;
+width: 483px !important;
+height: 264px !important;
+border-radius: 12px;
+}
+
+/*define the close button*/
+
+.close {
+position: absolute;
+right: 35px;
+top: 15px;
+color: #000;
+font-size: 40px;
+font-weight: bold;
+}
+
+/*define the close hover and focus effects*/
+
+.close:hover,
+.close:focus {
+color: red;
+cursor: pointer;
+}
+
+.clearfix::after {
+content: "";
+clear: both;
+display: table;
+}
+
+@media screen and (max-width: 300px) {
+
+  .modal0  .cancelbtn,
+  .modal0  .savebtn {
+width: 100%;
+}
+}
+.Branches-Statistics .modal0 .form-select    {
+color: #0D4D9A;
+
+border: 1px solid #0D4D9A;
+
+border-radius: 6px!important;
+}
+
+
+
+.Branches-Statistics  .modal0 input::placeholder {
+color: #0D4D9A;
+
+}
+
+.modal0 .form-select {
+color: #0D4D9A;
+border: 1px solid#0D4D9A;
+}
+
+th.Branch1{
+
+color: #464E5F !important;
+font-size: 12px !important;
+font-weight: 700;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/********************/
+
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+
+
+
+
+
+
+
+
+/**********************************************************************************************************************************************/
+
+/* Style the sidenav links and the dropdown button */
+.sidenav a, .dropdown-btn {
+padding: 6px 8px 6px 16px;
+text-decoration: none;
+font-size: 15px;
+color: #ffff;
+display: block;
+border: none;
+background: #0D4D9A;
+width: 100%;
+text-align: left;
+cursor: pointer;
+outline: none;
+}
+
+/* On mouse-over */
+.sidenav a:hover, .dropdown-btn:hover {
+color: #f1f1f1;
+}
+
+
+/* Add an active class to the active dropdown button */
+.active {
+color: white;
+}
+
+/* Dropdown container (hidden by default). Optional: add a lighter background color and some left padding to change the design of the dropdown content */
+.dropdown-container {
+display: none;
+background-color: #262626;
+padding-left: 8px;
+}
+
+/* Optional: Style the caret down icon */
+.fa-caret-down {
+float: right;
+padding-right: 8px;
+}
+
+/* Some media queries for responsiveness */
+@media screen and (max-height: 450px) {
+.sidenav {padding-top: 15px;}
+.sidenav a {font-size: 18px;}
+}
+
+.fa-circle{
+font-size: 5px;
+color:#ffff;margin-right: 5px;
+}
+
+.scroll-sidebar,#main-wrapper[data-layout=horizontal] .left-sidebar[data-sidebarbg=skin6] .sidebar-nav ul, #main-wrapper[data-layout=vertical] .left-sidebar[data-sidebarbg=skin6] .sidebar-nav ul {
+background: #0D4D9A !important;
+}
+.sidebar-nav ul .sidebar-item .sidebar-link .hide-menu{
+color: #ffff;
+font-size: 15px;
+
+}
+[type=button]:not(:disabled), [type=reset]:not(:disabled), [type=submit]:not(:disabled), button:not(:disabled) {
+cursor: pointer;
+border: none;
+}
+.active {
+color: white;
+}
+
+.Reports{
+margin-left: 10px;
+}
+
+
+/***************************************************************************************/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*****************/
+#left {
+float: left;
+text-align: left;
+color: #113b33;
+}
+
+
+#right {
+float: right;
+text-align: right;
+}
+
+h2.HourlySales{
+
+color: #0D4D9A;
+text-align: left;
+}
+
+
+#myChart01{
+width:300px;
+height:300px; 
+-ms-transform: rotate(-25.2deg); /* IE 9 */
+-webkit-transform: rotate(-25.2deg); /* Chrome, Safari, Opera */
+transform: rotate(360.2deg);
+
+}
+
+h2.doughnut{
+color: #0D4D9A;
+text-align:  center;
+margin: 50px 0px;
+font-size:18px !important;
+}
+
+.card-body{
+/* height: 1000px;*/
+}
+#home .linksss {
+
+background-color: #f8f8f9;
+
+}
+
+.Branches .content{
+width: 260px; 
+background-color: #E1E8F8;
+height: 100%;
+padding: 10px 15px;
+padding-top: 5px;
+}
+.Branches .content h2{
+font-size: 13px;
+font-weight: 800;
+color: #0D4E9A;
+text-align: center;
+}
+.Branches .content p{
+font-size: 12px;
+color: #0D4E9A; 
+font-weight: 800;
+margin-top: 5px;
+
+}
+.Branches .content img{
+height: 26px;
+
+}
+th{
+background-color: #F3F6F9!important;
+font-size: 13px;
+color: #B5B5C3;
+
+}
+
+thead {
+border-radius: 16px  !important;
+
+}
+
+td{
+font-size: 12px;
+color: #464E5F !important;
+}
+.Branch1{
+background-color: #FFFF!important;
+color:#464E5F !important;
+font-weight: 500;
+
+}
+
+caption{
+font-size: 24px;
+color: #0D4E9A  ;
+margin: 20px;
+
+
+}
+
+/***********/
+.Inventory  {
+margin:50px 0px;
+}
+.Inventory .content{
+width: 260px; 
+background-color: #E1E8F8;
+height: 100%;
+padding: 10px 15px;
+padding-top: 5px;
+}
+.Inventory .content h2{
+font-size: 14px;
+font-weight: 800;
+color: #0D4E9A;
+text-align: left;
+}
+.Inventory .content p{
+font-size: 12px;
+color: #0D4E9A; 
+font-weight: 800;
+margin-top: 5px;
+
+}
+.Inventory .content img{
+height: 26px;
+
+}
+
+.Inventorytext{
+padding:0% 10%;     
+}
+/*********/
+.Inventorytable{
+
+margin: 50px 0px;
+}
+.Inventorytable h3{
+color: #0D4D9A;
+font-size: 20px;
+}
+
+.Inventorytable th{
+color: #B5B5C3 !important;
+font-size: 14px !important;
+font-weight: 600 !important;
+}
+th.Warehouse{
+background-color: #ffff!important;
+font-size: 12px!important;
+color:#464E5F!important;
+
+}
+.Inventorytable th{
+
+color:#B5B5C3 ;
+}
+.Inventorytable th.action{
+
+color:red ;
+cursor: pointer;
+}
+.WastedItems{
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(242, 242, 242, 0.73);
+border-radius: 12px;
+padding: 30px;
+border: 1px solid rgb(206, 202, 202) !important;
+margin: 0 8%;
+}
+.WastedItems th ,.WastedItems td{
+background-color: #ffff !important;
+color: #0D4D9A !important;
+border: none;
+font-size: 15px !important;
+font-weight: 800;
+}
+
+.WastedItems h3{
+color: #0D4D9A !important;
+font-size: 18px;
+text-align: center;
+border-bottom: 1px solid rgba(0, 0, 0, 0.09);
+padding: 20px 0px;
+}
+
+
+
+
+
+
+
+body
+{
+font-family: 'Roboto', sans-serif !important;
+
+
+}
+
+
+
+
+.table thead th {
+color: #7a6554;
+font-weight: 700;
+text-transform:uppercase !important;
+
+}
+
+
+/***********************************************************************/
+
+.modal0  {
+display: none;
+position:fixed;
+z-index: 1;
+
+height: auto;
+
+overflow: auto;
+background-color: rgb(0, 0, 0);
+background-color: rgba(0, 0, 0, 0.4);
+/*  padding-top: 60px;*/
+width: 868px;
+left: 29%;
+top: 100px;
+border-radius: 12px;
+
+
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.1);
+
+}
+
+/*define the modal-content background*/
+
+.modal0 .modal-content {
+background-color: #fefefe;
+border: 1px solid #888;
+width: 868px;
+
+height: auto;
+border-radius: 12px;
+}
+
+.card .card-body span {
+font-size: 16px;
+font-weight: 300;
+height: 37px;
+}
+
+/*************************************************/
+
+hr{
+color: #D9DAE6;
+border: 1px solid #D9DAE6;
+}
+
+#id013 h5 {
+color: #0D4E9A !important;
+font-size: 21px !important;
+font-weight: bold;
+}
+
+.btn-warning {
+color: #212529;
+background-color: #ffc107;
+border-color: #ffc107;
+display: none !important;
+
+}
+
+.sidebar-nav a:hover{
+  color: #FB8500 !important;
+  text-decoration: underline;
+  }

@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/habibmhamadi/multi-select-tag/dist/css/multi-select-tag.css">
+    <script src="https://cdn.jsdelivr.net/gh/habibmhamadi/multi-select-tag/dist/js/multi-select-tag.js"></script>
+    <!-- Favicon icon -->
+    <link rel="icon" type="image/png" sizes="16x16" href="../assets/images/favicon.png">
+    <!-- Custom CSS -->
+    <link href="css/style.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/css/bootstrap-datepicker.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+        integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="css/Customers.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+    <!-- ============================================================== -->
+    <!-- Preloader - style you can find in spinners.css -->
+    <!-- ============================================================== -->
+    <div class="preloader">
+        <div class="lds-ripple">
+            <div class="lds-pos"></div>
+            <div class="lds-pos"></div>
+        </div>
+    </div>
+    <!-- ============================================================== -->
+    <!-- Main wrapper - style you can find in pages.scss -->
+    <!-- ============================================================== -->
+    <div id="main-wrapper" data-layout="vertical" data-navbarbg="skin5" data-sidebartype="full"
+        data-sidebar-position="absolute" data-header-position="absolute" data-boxed-layout="full">
+        <!-- ============================================================== -->
+        <!-- Topbar header - style you can find in pages.scss -->
+        <!-- ============================================================== -->
+        <header class="topbar" data-navbarbg="skin6">
+            <nav class="navbar top-navbar navbar-expand-md navbar-dark">
+                <div class="navbar-header" data-logobg="skin6">
+                    <!-- ============================================================== -->
+                    <!-- Logo -->
+                    <!-- ============================================================== -->
+                    <a class="navbar-brand ms-4" href="index.html">
+                        <!-- Logo icon -->
+                        <b class="logo-icon">
+                            <!--You can put here icon as well // <i class="wi wi-sunset"></i> //-->
+                            <!-- Dark Logo icon -->
+                            <img src="../assets/images/logo-light-icon.png" alt="homepage" class="dark-logo" />
+
+                        </b>
+                        <!--End Logo icon -->
+                        <!-- Logo text -->
+                        <span class="logo-text">
+                            <!-- dark Logo text -->
+ 
+                        </span>
+                    </a>
+
+                    <a class="nav-toggler waves-effect waves-light text-white d-block d-md-none"
+                        href="javascript:void(0)"><i class="ti-menu ti-close"></i></a>
+                </div>
+                <!-- ============================================================== -->
+                <!-- End Logo -->
+                <!-- ============================================================== -->
+                <div class="navbar-collapse collapse" id="navbarSupportedContent" data-navbarbg="skin5">
+                    <ul class="navbar-nav d-lg-none d-md-block ">
+                        <li class="nav-item">
+                            <a class="nav-toggler nav-link waves-effect waves-light text-white "
+                                href="javascript:void(0)"><i class="ti-menu ti-close"></i></a>
+                        </li>
+                    </ul>
+                    <!-- ============================================================== -->
+                    <!-- toggle and nav items -->
+                    <!-- ============================================================== -->
+                    <ul class="navbar-nav me-auto mt-md-0 ">
+                        <!-- ============================================================== -->
+                        <!-- Search -->
+                        <!-- ============================================================== -->
+
+                        <li class="nav-item search-box">
+                            <a class="nav-link text-muted" href="javascript:void(0)"><i class="ti-search"></i></a>
+                            <form class="app-search" style="display: none;">
+                                <input type="text" class="form-control" placeholder="Search &amp; enter"> <a
+                                    class="srh-btn"><i class="ti-close"></i></a>
+                            </form>
+                        </li>
+                    </ul>
+
+                    <!-- ============================================================== -->
+                    <!-- Right side toggle and nav items -->
+                    <!-- ============================================================== -->
+                    <ul class="navbar-nav">
+
+                       
+                        <!-- ============================================================== -->
+                        <!-- User profile and search -->
+                        <!-- ============================================================== -->
+                        
+                        
+                        <li class="nav-item dropdown lan" style="margin-right: 50px;">
+                            <select id="select_id" class="form-select form-select-sm  selectax" aria-label=".form-select-sm example">
+                            <option selected value="en" data-i18n="english">English</option>
+                            <option  value="ar" data-i18n="arabic">العربية </option>
+                            
+                          </select>
+                        </li>
+
+                        <li class="nav-item dropdown imgli" style="margin-top:7px; margin-right: 50px;" >
+                          <img src="../assets/images/nev.svg">
+                   </li>
+
+                        <li class="nav-item dropdown">
+                          <li class="nav-item dropdown lan">
+                            <select class="form-select form-select-sm" aria-label=".form-select-sm example">
+                              <option selected>Alyaa Mostafa</option>
+                              <option value="1">Alyaa Mostafa</option>
+                              
+                            </select>
+                          </li>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <!-- ============================================================== -->
+        <!-- End Topbar header -->
+        <!-- ============================================================== -->
+        <!-- ============================================================== -->
+        <!-- Left Sidebar - style you can find in sidebar.scss  -->
+        <!-- ============================================================== -->
+        <aside class="left-sidebar" data-sidebarbg="skin6">
+            <!-- Sidebar scroll-->
+            <div class="scroll-sidebar">
+                <!-- Sidebar navigation-->
+                <nav class="sidebar-nav">
+                    <ul id="sidebarnav">
+                        <!-- User Profile-->
+
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link waves-effect waves-dark sidebar-link" href="index.html" aria-expanded="false">
+                                <img src="../assets/images/img2.svg">
+
+                                <span class="hide-menu" data-i18n="Dashboard">Dashboard</span></a>
+                        </li>
+
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link waves-effect waves-dark sidebar-link" href="pages-Orders.html" aria-expanded="false">
+                                <img src="../assets/images/img1.svg"><span class="hide-menu" data-i18n="Orders">Orders</span></a>
+                        </li>
+                        <li class="sidebar-item">
+                            <a class="sidebar-link waves-effect waves-dark sidebar-link" href="TodaysOrder.html" aria-expanded="false"> <img src="../assets/images/img3.svg"><span class="hide-menu" data-i18n="Todays">Today’s Order</span></a>
+                        </li>
+
+
+
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link waves-effect waves-dark sidebar-link" href="Customers.html" aria-expanded="false"> <img src="../assets/images/img4.svg">
+                                <span class="hide-menu" data-i18n="Customers">Customers</span></a>
+                        </li>
+
+                        <div class="sidenav">
+
+                            <button class="dropdown-btn"> <img src="../assets/images/img5.svg" class="img-fluid" alt="Responsive image">
+                                                   <span class="Reports" data-i18n="Reports"> Reports</span>   
+                                                  <i class="fa fa-caret-down"></i>
+                                                </button>
+                            <div class="dropdown-container">
+                                <a href="Sales.html" data-i18n="Sales"> <i class="fa-solid fa-circle"></i> Sales</a>
+                                <a href="Analysis.html" data-i18n="Analysis"><i class="fa-solid fa-circle"></i> Analysis  </a>
+                                <a href="Payments.html" data-i18n="Payments"><i class="fa-solid fa-circle"></i>Payments</a>
+                                <a href="InventoryLevels.html" data-i18n="Levels"><i class="fa-solid fa-circle"></i>Inventory Levels</a>
+                                <a href="InventoryControl.html" data-i18n="Control"><i class="fa-solid fa-circle"></i>Inventory Control</a>
+                                <a href="InventoryHistory.html" data-i18n="History"><i class="fa-solid fa-circle"></i>Inventory History</a>
+                                <a href="Reports.html" data-i18n="More"><i class="fa-solid fa-circle"></i>More</a>
+                            </div>
+                        </div>
+
+
+
+
+                        <div class="sidenav">
+                            <button class="dropdown-btn"> <img src="../assets/images/Union12.svg" class="img-fluid" alt="Responsive image">
+                                                   <span class="Reports" data-i18n="Inventory"> Inventory</span>   
+                                                  <i class="fa fa-caret-down"></i>
+                                                </button>
+                            <div class="dropdown-container">
+                                <a href="Items.html" data-i18n="Items"> <i class="fa-solid fa-circle"></i> Items</a>
+                                <a href="Suppliers.html" data-i18n="Suppliers"><i class="fa-solid fa-circle"></i> Suppliers  </a>
+                                <a href="PurchaseOrders.html" data-i18n="PurchaseOrders"><i class="fa-solid fa-circle"></i>Purchase Orders</a>
+                                <a href="TransferOrders.html" data-i18n="TransferOrders"><i class="fa-solid fa-circle"></i>Transfer Orders</a>
+                                <a href="InventoryCount.html" data-i18n="Count"><i class="fa-solid fa-circle"></i>Inventory Count</a>
+                                <a href="PurchasingTransactions.html" data-i18n="Purchasing"><i class="fa-solid fa-circle"></i>Purchasing</a>
+                                <a href="#" data-i18n="Transfers"><i class="fa-solid fa-circle"></i>Transfers</a>
+                                <a href="#" data-i18n="Production"><i class="fa-solid fa-circle"></i>Production</a>
+
+                                <a href="Inventory.html" data-i18n="More"><i class="fa-solid fa-circle"></i>More</a>
+                            </div>
+                        </div>
+
+
+                        <div class="sidenav">
+                            <button class="dropdown-btn"> <img src="../assets/images/Menu.svg" class="img-fluid" alt="Responsive image">
+                                                   <span class="Reports" data-i18n="Menu"> Menu</span>   
+                                                  <i class="fa fa-caret-down"></i>
+                                                </button>
+                            <div class="dropdown-container">
+                                <a href="Categories.html" data-i18n="Categories"> <i class="fa-solid fa-circle"></i> Categories</a>
+                                <a href="Products.html" data-i18n="Products"><i class="fa-solid fa-circle"></i> Products  </a>
+                                <a href="Combos.html" data-i18n="Combos"><i class="fa-solid fa-circle"></i>Combos</a>
+                                <a href="GiftCards.html" data-i18n="Gift"><i class="fa-solid fa-circle"></i>Gift Cards</a>
+                                <a href="Modifiers.html" data-i18n="Modifiers"><i class="fa-solid fa-circle"></i>Modifiers</a>
+                                <a href="ModifierOptions.html" data-i18n="Options"><i class="fa-solid fa-circle"></i>Modifier Options</a>
+                                <a href="Groups.html" data-i18n="Groups"><i class="fa-solid fa-circle"></i>Groups</a>
+                            </div>
+                        </div>
+
+
+
+
+
+
+                        <div class="sidenav">
+
+                            <button class="dropdown-btn"> <img src="../assets/images/man.svg" class="img-fluid" alt="Responsive image">
+                                                   <span class="Reports" data-i18n="Manage"> Manage</span>   
+                                                  <i class="fa fa-caret-down"></i>
+                                                </button>
+                            <div class="dropdown-container">
+                                <a href="Users.html" data-i18n="Users"> <i class="fa-solid fa-circle"></i> Users</a>
+
+                                <a href="Roles.html" data-i18n="Roles"><i class="fa-solid fa-circle"></i> Roles  </a>
+                                <a href="Branches.html" data-i18n="Branches"><i class="fa-solid fa-circle"></i>Branches</a>
+                                <a href="Devices.html" data-i18n="Devices"><i class="fa-solid fa-circle"></i>Devices</a>
+                                <a href="Discounts.html" data-i18n="Discounts"><i class="fa-solid fa-circle"></i>Discounts</a>
+                                <a href="coupons.html" data-i18n="Coupons"><i class="fa-solid fa-circle"></i>Coupons</a>
+                                <a href="promotions.html" data-i18n="Promotions"><i class="fa-solid fa-circle"></i>Promotions</a>
+                                <a href="TimedEvents.html" data-i18n="Timed"><i class="fa-solid fa-circle"></i>Timed Events</a>
+                                <a href="Manage.html" data-i18n="More"><i class="fa-solid fa-circle"></i>More</a>
+
+
+                            </div>
+                        </div>
+
+
+
+
+
+
+
+                        <li class="sidebar-item">
+                            <a class="sidebar-link waves-effect waves-dark sidebar-link" href="Marketplace.html" aria-expanded="false"><img src="../assets/images/view-dashboard.svg"> <span class="hide-menu" data-i18n="MarketPlace">MarketPlace</span></a>
+                        </li>
+
+                    </ul>
+
+                </nav>
+                <!-- End Sidebar navigation -->
+            </div>
+            <!-- End Sidebar scroll-->
+
+        </aside>
+
+
+
+        <div class="page-wrapper">
+            <div class="Branches-Statistics">
+
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <h1 data-i18n="Devices">Devices</h1>
+
+                        </div>
+                        <div class="col-md-4">
+
+                            <div class="row">
+
+
+
+                                <div class="col-md-6">
+
+                                </div>
+
+
+                                <div class="col-md-6 ">
+                                    <button  onclick="document.getElementById('id02').style.display='block'" type="button" class="AddCustomer" data-i18n="CreateDevices">CreateDevices</button>
+
+
+
+
+
+                                </div>
+                            </div>
+
+
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- ============================================================== -->
+            <!-- End Page wrapper  -->
+            <!-- ============================================================== -->
+
+
+            <div class="links">
+
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-10">
+                            <div class="btn-group" role="group" aria-label="Basic radio toggle button group">
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off"
+                                    checked>
+                                <label class="btn btn-outline-primary" for="btnradio1" data-i18n="All">ALL</label>
+
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+                                <label class="btn btn-outline-primary" for="btnradio2" data-i18n="Cashier">Cashier</label>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+                                <label class="btn btn-outline-primary" for="btnradio3" data-i18n="KDS"  >KDS</label>
+
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio4" autocomplete="off">
+                                <label class="btn btn-outline-primary" for="btnradio4" data-i18n="Notifier">Notifier</label>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio5" autocomplete="off">
+                                <label class="btn btn-outline-primary" for="btnradio5" data-i18n="Display">Display</label>
+
+                                <input type="radio" class="btn-check" name="btnradio" id="btnradio6" autocomplete="off">
+                                <label class="btn btn-outline-primary" for="btnradio6" data-i18n="SubCashier">SubCashier</label>
+                            </div>
+                        
+                         
+
+
+                        </div>
+                        <div class="col-md-2">
+
+                            <div class="row">
+                                <div class="col-md-6 ifilter  ">
+
+
+
+                                </div>
+                                <div class="col-md-6 ifilter">
+
+                                    <button onclick="document.getElementById('id01').style.display='block'"
+                                        style="width:auto;" type="button" class="btn Edit  ms-4"><i
+                                            class="fa-solid fa-filter  fa-lg"></i></button>
+
+                                </div>
+
+
+
+
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+            <!-- ============================================================== -->
+
+
+            <!-- ============================================================== -->
+
+
+            <div class="container">
+
+                <table class="table caption-top">
+                    <thead>
+                        <tr>
+                            <th scope="col"> </th>
+                           
+                            <th scope="col" data-i18n="Name">Name</th>
+                            <th scope="col"data-i18n="Reference"> Reference</th>
+                            <th scope="col"data-i18n="Status">Status</th>
+                            <th scope="col"data-i18n="Type"> Type</th>
+                            <th scope="col"data-i18n="branch">branch</th>
+
+
+
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="Branch1">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="defaultCheck1">
+                                    <label class="form-check-label" for="defaultCheck1"></label>
+                                </div>
+                            </th>
+                            <td data-i18n="Cashier"><span class="line"> </span> Cashier</td>
+                            <td><span class="line"> </span>B01</td>
+                            <td data-i18n="Used"><span class="line"> </span> Used</td>
+
+                             <td><span class="line"> </span> kda0</td>
+                            <td data-i18n="MainBranch"><span class="line"> </span> Main Branch</td>
+
+
+                        </tr>
+
+                        <tr>
+                            <th scope="row" class="Branch1">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="defaultCheck1">
+                                    <label class="form-check-label" for="defaultCheck1"></label>
+                                </div>
+
+                            </th>
+                            <td data-i18n="Cashier"><span class="line"> </span> Cashier</td>
+                            <td><span class="line"> </span>B01</td>
+
+                            <td data-i18n="Used"><span class="line"> </span> Used</td>
+                            <td><span class="line"> </span> kda0</td>
+                            <td data-i18n="MainBranch"><span class="line"> </span> Main Branch</td>
+
+
+
+                        </tr>
+                        <tr>
+                            <th scope="row" class="Branch1">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="defaultCheck1">
+                                    <label class="form-check-label" for="defaultCheck1"></label>
+                                </div>
+                            </th>
+                            <td data-i18n="Cashier"><span class="line"> </span> Cashier</td>
+                            <td><span class="line"> </span>B01</td>
+
+                            <td data-i18n="Used"><span class="line"> </span> Used</td>
+                            <td><span class="line"> </span> kda0</td>
+
+                            <td data-i18n="MainBranch"><span class="line"> </span> Main Branch</td>
+
+
+                        </tr>
+
+                        <tr>
+                            <th scope="row" class="Branch1">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="defaultCheck1">
+                                    <label class="form-check-label" for="defaultCheck1"></label>
+                                </div>
+                            </th>
+                            <td data-i18n="Cashier"><span class="line"> </span> Cashier</td>
+
+                             <td><span class="line"> </span>B01</td>
+
+                            <td data-i18n="Used"><span class="line"> </span> Used</td>
+                            <td><span class="line"> </span> kda0</td>
+                            <td data-i18n="MainBranch"><span class="line"> </span> Main Branch</td>
+ 
+
+
+                        </tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    </tbody>
+                </table>
+            </div>
+
+
+
+
+
+
+            <div id="id01" class="modal">
+                <span onclick="document.getElementById('id01').style.display='none'" class="close" title="Close Modal">×</span>
+                <form class="modal-content animate" action="/action_page.php">
+                    <div class="container">
+ <h5  data-i18n="Filter">Filter</h5>
+<hr>
+                        <div class="row">
+
+                            <div class="col-md-12">
+                                <label><b data-i18n="Name">Name </b></label>
+                                <input type="text" placeholder= " " name=" " required>
+                            </div>
+
+
+
+                            <div class="col-md-12">
+                                <label><b data-i18n="referencenumber">reference number *</b></label>
+                                <input type="text" placeholder= " " name=" " required>
+                            </div>
+
+                            <div class="col-md-12">
+                                <label><b data-i18n="Code">Code *</b></label>
+                                <input type="text" placeholder= " " name=" " required>
+                            </div>
+                            <div class="col-md-12">
+                                <label><b data-i18n="Type">type *
+                                 </b></label>
+                                <select class="form-select" aria-label="Default select example">
+                                    <option selected>Select Orders</option>
+                                    <option value="1">One</option>
+                                    <option value="2">Two</option>
+                                    <option value="3">Three</option>
+                                </select>
+                            </div>
+
+
+                             
+                            <div class="col-md-12">
+                                <h4 data-i18n="branch">branch</h4>
+                                <select name="branch" id="branch" multiple  >
+                                    <option value="1">Main Branch (B01)</option>
+                                    <option value="2">Main Branch (B02) </option>
+                                    <option value="3">Main Branch (B03)</option>
+                                    <option value="4">Main Branch (B04)</option>
+                                    <option value="5">Main Branch (B05)</option>
+            
+                                    <script>
+                                        new MultiSelectTag('branch', {
+                                            rounded: true, // default true
+            
+                                        })
+                                    </script>
+                                </select>
+                            </div>
+
+     
+                            <div class="col-md-12">
+                                <h4 data-i18n="Tag">tag*
+                                </h4>
+                                <select name="tag" id="tag" multiple  >
+                                    <option value="1">Main Branch (B01)</option>
+                                    <option value="2">Main Branch (B02) </option>
+                                    <option value="3">Main Branch (B03)</option>
+                                    <option value="4">Main Branch (B04)</option>
+                                    <option value="5">Main Branch (B05)</option>
+            
+                                    <script>
+                                        new MultiSelectTag('tag', {
+                                            rounded: true, // default true
+            
+                                        })
+                                    </script>
+                                </select>
+                            </div>
+                            
+                            
+
+                           
+
+                            <div class="col-md-12">
+                                <label><b data-i18n="inuse">inuse *
+                                </b></label>
+                                <select class="form-select" aria-label="Default select example">
+                                    <option selected>Select Orders</option>
+                                    <option value="1">One</option>
+                                    <option value="2">Two</option>
+                                    <option value="3">Three</option>
+                                </select>
+                            </div>
+
+
+ 
+                            <div class="col-md-12">
+                                <label><b data-i18n="online">online </b></label>
+                                <select class="form-select" aria-label="Default select example">
+                                    <option selected>Select Orders</option>
+                                    <option value="1">One</option>
+                                    <option value="2">Two</option>
+                                    <option value="3">Three</option>
+                                </select>
+                            </div>
+
+                            
+
+ 
+                            
+
+
+
+ 
+            
+            
+            
+                            <div class="clearfix">
+            
+                                <button type="submit" class="savebtn" data-i18n="Save">Save</button>
+                                <button type="button" onclick="document.getElementById('id01').style.display='none'"
+                                    class="cancelbtn" data-i18n="Cancel">Cancel</button>
+            
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!--close the modal by just clicking outside of the modal-->
+            <script>
+                var modal = document.getElementById('id01');
+
+                window.onclick = function (event) {
+                    if (event.target == modal) {
+                        modal.style.display = "none";
+                    }
+                }
+            </script>
+
+
+
+
+<div id="id02" class="modal">
+    <span onclick="document.getElementById('id02').style.display='none'" class="close" title="Close Modal">×</span>
+    <form class="modal-content animate" action="/action_page.php">
+        <div class="container">
+<h5  data-i18n="CreateDevices">Creat Devices</h5>  
+<hr>
+            <div class="row">
+ 
+
+                <div class="col-md-12">
+                    <label><b data-i18n="Type">type </b></label>
+                    <select class="form-select" aria-label="Default select example">
+                        <option selected>Select Orders</option>
+                        <option value="1">One</option>
+                        <option value="2">Two</option>
+                        <option value="3">Three</option>
+                    </select>
+                </div>
+
+                <div class="col-md-12">
+                    <label><b data-i18n="Name">Name *</b></label>
+                    <input type="text" placeholder= " " name=" " required>
+                </div>
+
+                <div class="col-md-12">
+                    <label><b data-i18n="referencenumber">reference number * </b></label>
+                    <input type="text" placeholder= " " name=" " required>
+                </div>
+               
+
+
+                 
+                <div class="col-md-12">
+                     <label><b data-i18n="branch">branch *</b></label>
+                     <select name="branch2" id="branch2" multiple  >
+                        <option value="1">Main Branch (B01)</option>
+                        <option value="2">Main Branch (B02) </option>
+                        <option value="3">Main Branch (B03)</option>
+                        <option value="4">Main Branch (B04)</option>
+                        <option value="5">Main Branch (B05)</option>
+
+                        <script>
+                            new MultiSelectTag('branch2', {
+                                rounded: true, // default true
+
+                            })
+                        </script>
+                    </select>
+                </div>
+
+
+                
+
+
+
+
+
+
+
+                <div class="clearfix">
+
+                    <button type="submit" class="savebtn" data-i18n="Save">Save</button>
+                    <button type="button" onclick="document.getElementById('id02').style.display='none'"
+                        class="cancelbtn" data-i18n="Cancel">Cancel</button>
+
+                </div>
+            </div>
+        </div>
+    </form>
+</div>
+
+<!--close the modal by just clicking outside of the modal-->
+<script>
+    var modal = document.getElementById('id02');
+
+    window.onclick = function (event) {
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+            <style>
+                .btn-outline-primary {
+                    color: #0D4E9A;
+                    border-color: #DFDFDF;
+                    height: 39px;
+                }
+
+
+                .table td,
+                .table th {
+                    padding: 0.75rem;
+                    vertical-align: top;
+                    border-top: 1px solid #dee2e6;
+                    font-weight: 600;
+                }
+            </style>
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+
+
+
+        <!-- ============================================================== -->
+        <!-- End Page wrapper  -->
+        <!-- ============================================================== -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+    <!-- ============================================================== -->
+    <!-- End Wrapper -->
+    <!-- ============================================================== -->
+    <!-- ============================================================== -->
+    <!-- All Jquery -->
+    <!-- ============================================================== -->
+    <!-- Bootstrap tether Core JavaScript -->
+    <script src="js/app-style-switcher.js"></script>
+    <!--Wave Effects -->
+    <script src="js/waves.js"></script>
+    <!--Menu sidebar -->
+    <script src="js/sidebarmenu.js"></script>
+    <!--Custom JavaScript -->
+    <script src="js/custom.js"></script>
+
+    <script type="text/javascript">
+        $(function () {
+            $('#datepicker').datepicker();
+        });
+    </script>
+
+
+
+
+
+
+<style>
+.links label {
+font-weight: 700;
+}
+
+.shape {
+
+
+width: 50px;
+height: 50px;
+left: 336px;
+top: 358px;
+
+background: #F3F6F9;
+border: 1px solid #D9DAE6;
+border-radius: 6px;
+display: inline-block;
+}
+
+
+
+.tdActive {
+font-weight: bold;
+
+color: #2DAC00 !important;
+}
+
+
+.table thead th {
+vertical-align: bottom;
+border-bottom: 2px solid #dee2e6;
+text-transform: uppercase;
+}
+
+h1 {
+font-weight: bold;
+font-size: 20px;
+}
+.btn-outline-primary {
+
+width: auto;
+}
+
+</style>
+
+<style>
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+
+.left-sidebar img{
+
+margin-right:7px ;
+height: 22px !important;
+width:22px !important;
+}
+
+
+.left-sidebar img {
+margin-right: 7px;
+height: 22px !important;;
+width: 22px !important;;
+}
+
+
+
+
+.sidebar-nav ul .sidebar-item .sidebar-link .hide-menu {
+color: #ffff;
+font-size: 15px;
+margin-left: 12px;
+margin-top: 5px;
+}
+
+#main-wrapper[data-layout=horizontal] .topbar .top-navbar .navbar-header[data-logobg=skin6], #main-wrapper[data-layout=vertical] .topbar .top-navbar .navbar-header[data-logobg=skin6]{
+background: #ffff !important;
+
+
+}
+.topbar .top-navbar {
+background: #ffff !important;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(217, 218, 230, 0.3); 
+}
+
+.lan{
+margin-top: 25px;
+}
+
+
+
+#main-wrapper[data-layout=horizontal] .left-sidebar[data-sidebarbg=skin6] .sidebar-nav ul .sidebar-item .sidebar-link.active, #main-wrapper[data-layout=vertical] .left-sidebar[data-sidebarbg=skin6] .sidebar-nav ul .sidebar-item .sidebar-link.active{
+background: #0D4D9A !important; 
+/* color: #fff; */
+/* font-weight: 400; */
+-webkit-box-shadow:none !important;  
+box-shadow:none !important;  
+
+}
+
+.sidebar-nav ul .sidebar-item:hover {
+background: #FFFFFF;
+opacity: 0.8;
+background: #FB8500;
+color: #ffff;
+}
+
+.sidebarnav [type=button]:not(:disabled),   [type=reset]:not(:disabled),        button:not(:disabled):hover{
+background: #FB8500;
+opacity: 0.8;
+color: #ffff;
+
+}
+
+#left ,#right{
+
+color: #0D4D9A !important;
+font-weight: bold;
+font-size: 14px;
+font-family: 'Roboto', sans-serif !important;
+
+}
+
+.nav-tabs li {
+
+font-weight: bold;
+font-size: 18px;
+}
+.sidebar-nav ul .sidebar-item .sidebar-link .hide-menu {
+color: #ffff;
+font-size: 17px;
+margin-left: 12px;
+margin-top: 5px;
+font-weight: bold;
+}
+.Reports {
+margin-left: 10px;
+font-size: 20px;
+color: #ffff;
+font-size: 17px;
+margin-left: 12px;
+margin-top: 5px;
+font-weight: bold;
+}
+
+
+.sidebar-nav li :hover{
+
+background-color: #FB8500 !important;
+}
+
+
+a.sidebar-link.waves-effect.waves-dark.sidebar-link.active:hover{
+background-color: #FB8500 !important;
+color:#ffff !important;
+
+
+}
+#main-wrapper[data-layout=horizontal] .left-sidebar[data-sidebarbg=skin6] .sidebar-nav ul .sidebar-item .sidebar-link.active, #main-wrapper[data-layout=vertical] .left-sidebar[data-sidebarbg=skin6] .sidebar-nav ul .sidebar-item .sidebar-link.active:hover{
+
+background-color: #FB8500 !important;
+opacity: 0.16;
+color:#ffff !important;
+}
+button.btn.Edit.ms-4:hover{
+background-color:transparent !important;
+
+
+}
+
+
+
+.scroll-sidebar {
+height: calc(100% - 0px);
+position: relative;
+}
+
+.sidebar-nav {
+padding:0px;  
+}
+
+
+
+.modal  {
+width:444px !important;
+top: 10px ;
+height: 600px !important;
+overflow:auto !important;
+z-index: 100;
+}
+.modal .mult-select-tag .body {
+width: 367px ;
+border-radius: 8px !important;
+border: 1px solid #464E5F;
+margin: 0px !important;
+
+}
+.modal  .modal-content {
+width:444px !important;
+overflow:auto !important;
+height: 600px !important;
+
+}
+.modal  input , .modal select{
+border: 1px solid #464E5F;
+
+
+border-radius: 8px !important;
+
+height: 37px !important;
+width: 367px !important;
+}
+.modal  label{
+color: #0D4D9A !important;
+width:87% !important;
+padding-left: 0px !important;
+font-size: 14px;
+
+}
+.modal  h4{
+font-size: 14px;
+padding-left: 0px !important;
+
+}
+.modal  input[type=text], .modal  select {
+text-align: left  ;
+margin: 0px !important; 
+}
+#id01 label {
+padding-left: 0px !important;
+margin-left: 0px !important;
+
+}
+
+
+
+#id02{
+height: 480px !important;
+
+}
+
+#id02 .modal-content {
+
+height: 480px !important;
+
+}
+#id02  .cancelbtn, #id02  .savebtn {
+float: none !important;  
+margin-top: 40px !important;
+}
+</style>
+<script>
+
+var dropdown = document.getElementsByClassName("dropdown-btn");
+var i;
+
+for (i = 0; i < dropdown.length; i++) {
+dropdown[i].addEventListener("click", function() {
+this.classList.toggle("active");
+var dropdownContent = this.nextElementSibling;
+if (dropdownContent.style.display === "block") {
+dropdownContent.style.display = "none";
+} else {
+dropdownContent.style.display = "block";
+}
+});
+}
+
+
+
+
+
+</script>
+       
+
+<script>
+    const translations = {
+        en: {
+            home: "Home",
+            about: "About",
+            contact: "Contact us",
+            selectLanguage: "Select a language",
+            english: "English",
+            arabic: "Arabic",
+            Combos: "Combos ",
+            Createcombo: "Create a combo",
+            All: "All",
+            Active: "Active",
+            Inactive: "Inactive",
+            deleted: "deleted",
+            UpdatedAfter: "Updated After",
+            CreatDiscounts: "Creat Discounts",
+
+            ptab: "With a combo, you can sell a specific group of products together at a different price than if they were sold separately",
+            Dashboard: "Dashboard",
+            Orders: " Orders",
+            Todays: "Today’ s Order",
+            Customers: "Customers",
+            Reports: "Reports",
+            Sales: "  Sales",
+            Analysis: "Analysis",
+            Payments: "Payments",
+            Levels: " Inventory Levels",
+            Control: "Inventory Control",
+            History: "Inventory History",
+            Inventory: "Inventory",
+            Items: "Items",
+            Manage: "Manage",
+            Suppliers: "Suppliers",
+            CreateDevices: "Create Devices",
+            PurchaseOrders: "Purchase Orders",
+            TransferOrders: "Transfer Orders",
+            Count: "Inventory Count",
+            Used: "Used  ",
+            Purchasing: "Purchasing",
+            Transfers: "Transfers",
+            Production: "Production",
+            Categories: "Categories",
+            Products: "Products",
+            Combos: "Combos",
+            Gift: " Gift Cards",
+            Modifiers: "Modifiers",
+            Menu: "Menu",
+            Options: " Modifier Options",
+            Groups: "Groups",
+            Timed: "Timed Events",
+            Promotions: "Promotions",
+            Coupons: "Coupons",
+            Users: "Users",
+            Roles: "Roles",
+            Branches: "Branches",
+            Devices: "Devices",
+            Discounts: "Discounts",
+            More: "More",
+            MarketPlace: "MarketPlace",
+            Category: "Categories",
+            Filter: " Filter",
+            Name: "Name",
+            identification: "identification code",
+            barcode: "barcode ",
+            Categories: "Categories",
+            groups: "groups",
+            Tags: "Tags",
+            deleted: "deleted",
+            Updated: "Updated After",
+            Save: "Save",
+            Cancel: "Cancel",
+            Createcombo: " Create a combo",
+            Voids: "Voids and Returns",
+            Export:"Export",
+            Cashier :"Cashier",
+            Notifier:"Notifier",
+            SubCashier :"SubCashier",
+            Display:"Display",
+            PRODUCT :"PRODUCT",
+            branch:"BRANCH	",
+             branchreference:"BRANCH REFERENCE	",
+              Type :"TYPE",
+              ORDERCREATOR :"ORDER CREATOR	",
+               approvedby :"APPROVED BY	",
+                TIME :"TIME",
+                TextBla:"Text Bla",
+                 orderrefrence :"ORDER REFRENCE	",
+                  Green :"Green Salad",
+                 MainBranch :"Main Branch",
+                 BO1:"BO1",
+                 Returned :"Returned",
+                 Alyaa:"Alyaa mostafa",
+                 num30 :"30	",
+                 October:"October 04, 10:31am	",
+                 Total :"Total",
+                 SAR :"SAR 473.91",
+                 DATEa:"DATE",
+                 Code:"Code",
+            AMOUNT :"AMOUNT",
+            User:"User",
+            BRANCH :"BRANCH",
+            REASON:"REASON",
+            NOTES :"NOTES",
+            planetorder :"planet order",
+            planet:"planet",
+            reasons :"The reasons",
+            Tag: "Tag",
+
+                selectall :"select all",
+                 referencenumber :"reference number",
+                 thenumber :"the number",
+                 branch:"branch",
+                 Client :"Client",
+                 condition:"the condition",
+                 Source :"Source",
+                 fTotal :"Total",
+                 Date :"Date of work",
+                 opening:"opening time",
+                 procedures :"procedures",
+                 Operationtype:"Operation type",
+                 Thereason :"The Reason",
+                 DrawerOperations:"Drawer Operations",
+                 cancelled:"The Reason",
+                 CreateModifiers :"Create a Modifiers",
+                 applied:"applied to",
+                            Discounttype :"Discount type",
+                            Taxable:"Tax able", 
+                            Reference:"Reference", 
+                            Status:"Status", 
+                            inuse:"inuse",
+                             online:"online",
+                             Menu: "Products  Menu",
+          Dashboard: "Summary",
+          KDS:" KDS",
+
+         },
+        ar: {
+            reasons :" الاسباب",
+            applied:"مُطبَّق على",
+                            Discounttype :"نوع الخصم",
+                            Taxable:"خاضع للضريبة",
+            home: "الصفحة الرئيسية",
+            about: "من نحن",
+            DrawerOperations:"عمليات الدرج",
+            TextBla:"نص بيلا",
+            CreatDiscounts: "إنشاء خصومات",
+            Used: "مستعمل  ",
+
+            contact: "تواصل معنا",
+            selectLanguage: "إختر لغة",
+            english: "الانجليزية",
+            arabic: "العربية",
+            Combos: " التحرير والسرد",
+            Createcombo: "إنشاء كومبو ",
+            All: "الكل ",
+            Active: "فعال",
+            Inactive: "غير فعال",
+            deleted: "محذوف",
+            ptab: "مع التحرير والسرد ، يمكنك بيع مجموعة معينة من المنتجات معًا بسعر مختلف عما لو تم بيعها بشكل منفصل",
+            Dashboard: "الرئيسية",
+            Orders: "الطلبات",
+            Todays: "طلب اليوم",
+            Customers: "العملاء",
+            Reports: "التقارير",
+            Sales: "المبيعات",
+            Analysis: "التحليلات",
+            Payments: "المدفوعات",
+            Levels: " مستويات المخزون",
+            Control: "حركة المخزون",
+            Manage: "الادارة",
+            History: "  تاريخ المخزون",
+            Inventory: "المخزون",
+            Items: "العناصر",
+            Suppliers: "الموردين",
+            PurchaseOrders: "طلبات الشراء",
+            TransferOrders: "طلبات التحويل",
+            Count: "عدد المخزون",
+            Purchasing: "الشراء",
+            Transfers: "التحويلات",
+            Production: "الإنتاج",
+            Categories: "التصنيفات",
+            Products: "المنتجات",
+            Combos: "الكومبو",
+            Gift: "بطاقات الهدايا",
+            Modifiers: "معدلات",
+            Menu: "القائمة",
+            Options: " خيارات الإضافات",
+            Groups: "المجموعات",
+            Timed: "الفعاليات المؤقتة",
+            Promotions: "الترقيات",
+            Coupons: "كوبونات",
+            Users: "المستخدمون",
+            Roles: "الأدوار",
+            Branches: "الفروع",
+            Devices: "الأجهزة",
+            Discounts: "الخصومات",
+            More: "المزيد",
+            MarketPlace: "المتجر",
+            Category: "الفئات",
+            planetorder :"نظام الكواكب",
+            planet:"الكوكب",
+            Filter: " الفلتر",
+            Name: " الاسم",
+            identification: "رمز التعريف",
+            barcode: "الباركود ",
+            Categories: "الفئات",
+            groups: "المجموعات",
+            Tags: "العلامات",
+            Tag: "الوسم",
+
+            deleted: "محذوف",
+            Updated: "تم التحديث بعد",
+            Save: "حفظ",
+            Cancel: "اغلاق",
+            Createcombo: "إنشاء كومبو",
+            Voids: "الفراغات والعوائد",
+            Export:"تصدير",
+            PRODUCT :"المنتج",
+            branch:"الفرع",
+             branchreference:"مرجع الفرع	",
+              Type :"النوع",
+              ORDERCREATOR :"مُنشئ الطلب	",
+               approvedby :" تمت الموافقة عليه من قِبل	",
+                TIME :"التوقيت",
+                 orderrefrence :"مرجع الطلب	",
+                 Green :"سلطة خضراء",
+                 MainBranch :"الفرع الرئيسي",
+                 BO1 :"BO1",
+                 KDS:"شاشة المطبخ",
+                 Returned:"عادت",
+                 Alyaa:"اية مصطفى",
+                 num30 :"30	",
+                 October:" أكتوبر:  4 أكتوبر ، 10:31 ص",
+                 Total :"المجموغ",
+                 SAR :" 473.91 ريال  ",
+                 CreateDevices: "إنشاء الأجهزة",
+
+                 selectall :"حدد الكل",
+                 referencenumber :"الرقم المرجعي",
+                 thenumber :"الرقم",
+                 branch:"الفرع",
+                 Client :"العميل",
+                 condition:"الشرط",
+                 Source :"المصدر",
+                 fTotal :"المجموع",
+                 Date :"تاريخ العمل",
+                 opening:"وقت الافتتاح",
+                 procedures :"الإجراءات",
+                  Operationtype:"نوع العملية",
+                 Thereason :"السبب",
+                 Code:" الكود",
+
+                 DATEa:"التاريخ",
+            AMOUNT :"المبلغ",
+            User:"المستخدم",
+            BRANCH :"الفرع",
+            REASON:"السبب",
+            NOTES :"ملاحظات",
+            Cashier :"الكاشير",
+            Notifier:"إشعار الطلبات",
+            SubCashier :"  كاشير  فرعي",
+            Display:"عارض الطلبات",
+            inuse:"قيد الاستخدام",
+            online:" اونلاين   ",
+            Taxable:"خاضع للضريبة", 
+                            Reference:"الرقم المرجعي", 
+                            Status:"الحالة", 
+
+                 cancelled:"ألغيت",
+                 CreateModifiers :"إنشاء معدِّلات",
+                 UpdatedAfter: "تم التحديث بعد",
+                 pp:  "مع التحرير والسرد ، يمكنك بيع مجموعة معينة من المنتجات معًا بسعر مختلف عما لو تم بيعها بشكل منفصل.",
+                 Menu: "قائمة المنتجات",
+          MarketPlace: "متجر التطبيقات",
+          Dashboard: "الملخص",
+
+          Filter: " تصفية",
+          Items: "مواد المخزون",
+            Suppliers: "الموردون",
+            Count: " جرد المخزون  ",
+            Combos: "وجبات الكومبو",
+            Categories: "التصنيفات",
+            Users: "المستخدمين  ",
+            Coupons: "الكوبونات",
+            Promotions: "العروض الترويجية",
+            Timed: "الفعاليات المؤقتة",
+            Promotions: "العروض الترويجية",
+          },
+    };
+
+    const languageSelector = document.querySelector("select");
+    languageSelector.addEventListener("change", (event) => {
+        setLanguage(event.target.value);
+        localStorage.setItem("lang", event.target.value);
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+        const language = localStorage.getItem("lang") || "en"; // اذا لم تكن اللغة متوفرة استخدم الانجليزية
+        setLanguage(language);
+    });
+
+    const setLanguage = (language) => {
+        const elements = document.querySelectorAll("[data-i18n]");
+        elements.forEach((element) => {
+            const translationKey = element.getAttribute("data-i18n");
+            element.textContent = translations[language][translationKey];
+        });
+
+    };
+</script>
+
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo&display=swap');
+
+    .sidenav a::before {
+        content: "\f111";
+        font-family: "Font Awesome 6 Free";
+        color: #dee2e6;
+        font-weight: 900;
+        -webkit-font-smoothing: antialiased;
+        display: var(--fa-display, inline-block);
+        font-style: normal;
+        font-variant: normal;
+        line-height: 1;
+        text-rendering: auto;
+        font-size: 5px;
+        margin-right: 5px;
+    }
+    
+    hr {
+        color: #D9DAE6;
+        border: 1px solid #D9DAE6;
+        margin: 0px;
+    }
+    
+    .modal input[type=text] {
+        border: 1px solid #464E5F!important;
+    }
+         .arlang {
+            font-family: 'Cairo', sans-serif !important;
+        }
+    .mystyle {
+        direction: rtl!important;
+        margin-right: 32px;
+    }
+    .mystyle5 { 
+        direction: ltr!important;
+     }
+    .mystyle2 {
+         direction: rtl!important;
+    }
+    
+    .mystyle3 {
+        margin-right: 88px;
+    }
+    .mystyle6 {
+        text-align: right !important;    }
+    
+    .ardir {
+        text-align: end !important;
+        margin-right: 58px!important;
+    }
+    .modal input  {
+    border: 1px solid #464E5F!important;
+}
+    .mystyle4 {
+        margin-left: 88px;
+        direction: rtl!important;
+    }
+
+
+    #id02 input, #id02 select {
+    border: 1px solid #464E5F !important;
+   
+}
+#id01 h4 {
+    color: #0D4E9A !important;
+    font-size: 15px !important;
+    border-bottom: 1px solid #D9DAE6;
+    padding-left: 44px;
+    padding-top: 0px;
+    font-weight: 600;
+}
+
+
+
+
+
+
+nav .sidenav i{
+    margin-top:5px;
+}
+
+
+.sidenavadropdownbtn{
+     width: 68%!important;
+     width: 94%!important;
+    text-align: right;
+    margin-right: 11px;
+    margin-bottom: 1px;
+    padding-bottom: 10px;
+    text-align: right !important;
+    padding-right: 15px !important;
+ }
+ .mystyle2 {
+         direction: rtl!important;
+    }
+    
+ .mystyle12 {
+    right: 0;
+    }
+    .mystylea {
+     direction: rtl !important;
+     }
+      .mystyle13 {
+margin-left:-211px !important;   
+ }
+
+ .mystyle15 {
+        direction: rtl!important;
+     }
+.mystyle20 {
+    margin: 0px 50px;
+    }
+
+    .AddCustomer {
+  
+    margin-left: 22px;}
+.mystyle11 {
+    width: 91%;
+     color: #212529;
+    margin: auto;
+    }
+    .linksv {
+    color: #FB8500;
+    margin-top: 70px;
+    background-color: #FFFFFF;
+    margin: auto;
+    width: 68%;}
+</style>
+<script>
+    $(document).ready(function() {
+        $(".selectax").change(function() {
+            var conceptName = $('.selectax').val();
+            if (conceptName == "ar") {
+
+                $(".Branches-Statistics,.title,.links .btn-group  ").addClass("mystyle");
+                $(".input-group  ").addClass("mystyle5");
+                $(".table  ").addClass("mystyle2");
+                $(".tab-pane p ").addClass("mystyle3");
+                $("a,h1,h2,h3,h4,h5,h6,li,ul,p,td,th,span ,label,input,button,select,.Branches-Statistics .form-select,.form-group").addClass("arlang");
+                $("#id01 h4,#id01 label,.modal h5,#id02 h4, #id02 label").addClass("ardir");
+                $(".Branches-Statistics h1,.title ,#id02 select,.modal select").addClass("mystyle6");
+ 
+                $(".imgli").addClass("mystyle20");
+$(" .sidenav a, .dropdown-btn ").addClass("sidenavadropdownbtn");
+                $(" .topbar  ").addClass("mystyle15");
+                $(" #main-wrapper[data-layout=vertical][data-sidebartype=full] .page-wrapper").addClass("mystyle13");
+                $(".left-sidebar").addClass("mystyle12");
+                $(" nav .dropdown-btn ,.sidenav a   ").addClass("mystylea");
+                $("  #sidebarnav ,.sidenav button").addClass("mystyle2");
+
+                $(".table").addClass("mystyle11");
+                $(".links").addClass("linksv");
+                 
+
+            } else {
+                $(".Branches-Statistics,.title ,.links .btn-group ").removeClass("mystyle");
+                $(".table").removeClass("mystyle2");
+                $(".input-group ").removeClass("mystyle5");
+                $(".Branches-Statistics h1,.title ,#id02 select,.modal select").removeClass("mystyle6");
+                $(".links").removeClass("linksv");
+
+ 
+                $(".tab-pane p").removeClass("mystyle3");
+                $("a,h1,h2,h3,h4,h5,h6,li,ul,p,td,th,span ,label,input,button,select,.Branches-Statistics .form-select,.form-group").removeClass("arlang");
+                $("#id01 h4,#id01 label,.modal h5,#id02 h4, #id02 label").removeClass("ardir");
+                $(" .sidenav a, .dropdown-btn  ").removeClass("sidenavadropdownbtn");
+                $(" .topbar  ").removeClass("mystyle15");
+                $(" #main-wrapper[data-layout=vertical][data-sidebartype=full] .page-wrapper").removeClass("mystyle13");
+                $(" nav .dropdown-btn ,.sidenav a   ").removeClass("mystylea");
+                $("  #sidebarnav ,.sidenav button").removeClass("mystyle2");
+
+                $(".left-sidebar").removeClass("mystyle12");
+
+                $(".table").removeClass("mystyle11");
+
+                $(".imgli").removeClass("mystyle20");
+
+
+            }
+
+
+        });
+    });
+</script>
+
+</body>
+
+</html>
